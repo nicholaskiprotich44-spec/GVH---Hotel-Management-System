@@ -1,0 +1,303 @@
+
+/* Contact Page Styles */
+.contact-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background-color: #f8f9fa;
+    padding: 2rem 0;
+    min-height: calc(100vh - 4rem - 24rem);
+    margin-top: 10px;
+  }
+  
+  .contact-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+  
+  .contact-header {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+  
+  .contact-header h1 {
+    font-size: 2.5rem;
+    color: #333;
+    position: relative;
+    display: inline-block;
+  }
+  
+  
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+  
+  /* Contact Information Styles */
+  .contact-info {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  }
+  
+  .info-section {
+    margin-bottom: 2rem;
+  }
+  
+  .info-section:last-child {
+    margin-bottom: 0;
+  }
+  
+  .info-section h3 {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .info-section h3 i {
+    color: #3b82f6;
+  }
+  
+  .info-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .info-section li {
+    margin-bottom: 1.5rem;
+  }
+  
+  .info-section li:last-child {
+    margin-bottom: 0;
+  }
+  
+  .phone-link, .email-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #3b82f6;
+    margin: 0.5rem 0;
+    transition: color 0.3s;
+  }
+  
+  .phone-link:hover, .email-link:hover {
+    color: #2563eb;
+  }
+  
+  .schedule {
+    font-size: 0.875rem;
+    color: #6b7280;
+  }
+  
+  .social-icons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #f3f4f6;
+    border-radius: 50%;
+    color: #3b82f6;
+    transition: all 0.3s ease;
+  }
+  
+  .social-icon:hover {
+    background-color: #3b82f6;
+    color: white;
+    transform: translateY(-3px);
+  }
+  
+  .email-info, .address-info {
+    margin-top: 1rem;
+  }
+  
+  /* Form Styles */
+  .form-group {
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #374151;
+  }
+  
+  .form-group input, 
+  .form-group textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    background-color: #f9fafb;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  
+  .form-group input:focus, 
+  .form-group textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+  }
+  
+  .submit-btn {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 1.5rem;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 0.375rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .submit-btn:hover {
+    background-color: #2563eb;
+  }
+  
+  /* Live Chat Styles */
+  .chat-container {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  
+  .chat-header {
+    background-color: #3b82f6;
+    color: white;
+    padding: 1.5rem;
+  }
+  
+  .chat-header h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .chat-header p {
+    opacity: 0.9;
+    font-size: 0.875rem;
+  }
+  
+  .chat-messages {
+    flex-grow: 1;
+    padding: 1.5rem;
+    overflow-y: auto;
+    height: 350px;
+  }
+  
+  .message {
+    margin-bottom: 1rem;
+    display: flex;
+  }
+  
+  .user-message {
+    justify-content: flex-end;
+  }
+  
+  .message-bubble {
+    max-width: 80%;
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+  }
+  
+  .agent-message .message-bubble {
+    background-color: #f3f4f6;
+    color: #374151;
+    border-top-left-radius: 0;
+  }
+  
+  .user-message .message-bubble {
+    background-color: #3b82f6;
+    color: white;
+    border-top-right-radius: 0;
+  }
+  
+  .message-time {
+    display: block;
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+    opacity: 0.7;
+  }
+  
+  .chat-input {
+    padding: 1rem;
+    border-top: 1px solid #e5e7eb;
+  }
+  
+  .chat-input form {
+    display: flex;
+    gap: 0.5rem;
+  }
+  
+  .chat-input input {
+    flex-grow: 1;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    background-color: #f9fafb;
+  }
+  
+  .chat-input input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+  }
+  
+  .chat-input button {
+    padding: 0.75rem 1.5rem;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 0.375rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .chat-input button:hover {
+    background-color: #2563eb;
+  }
+  
+  /* Responsive styles */
+  @media (max-width: 992px) {
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .chat-container {
+      height: 500px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .contact-header h1 {
+      font-size: 2rem;
+    }
+    
+    .info-section h3 {
+      font-size: 1.2rem;
+    }
+    
+    .chat-container {
+      height: 400px;
+    }
+  }

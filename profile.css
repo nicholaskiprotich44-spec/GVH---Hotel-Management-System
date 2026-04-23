@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    
+        background-image: url('images/triangles.png');
+        background-size: cover;  
+        background-position: center center;  
+        background-repeat: no-repeat; 
+    
+    
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: #3b92f4;
+    color: white;
+    margin-top: 20px;
+    padding: 20px 0;
+    text-align: center;
+    border-radius: 10px 10px 0 0;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.header nav {
+    margin-top: 10px;
+}
+
+.header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.1rem;
+}
+
+.header nav a:hover {
+    text-decoration: underline;
+}
+
+.profile-section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+.profile-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.details p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.details p strong {
+    font-weight: 700;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #f2f2f2;
+}
+
+table tr:hover {
+    background-color: #f9f9f9;
+}
+
+a {
+    color: #4CAF50;
+    font-size: 1.1rem;
+}
+
+a:hover {
+    text-decoration: underline;
+}

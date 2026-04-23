@@ -1,0 +1,221 @@
+
+/* About Page Styles */
+.about-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background-color: #f8f9fa;
+    padding: 2rem 0;
+    min-height: calc(100vh - 4rem - 24rem);
+  }
+  
+  .about-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+  
+  .about-header {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+  
+  .about-header h1 {
+    font-size: 2.5rem;
+    color: #333;
+    position: relative;
+    display: inline-block;
+  }
+  
+  .about-header h1:after {
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 3px;
+    background-color: #3b82f6;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+    align-items: center;
+  }
+  
+  .about-text h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+  }
+  
+  .about-text p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+  
+  .about-image {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease;
+  }
+  
+  .about-image img:hover {
+    transform: scale(1.05);
+  }
+  
+  .about-values {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+  
+  .about-values h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 2rem;
+    position: relative;
+    display: inline-block;
+  }
+  
+  .about-values h2:after {
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 3px;
+    background-color: #3b82f6;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+  
+  .value-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .value-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  }
+  
+  .value-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #ebf5ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+  }
+  
+  .value-icon i {
+    font-size: 1.5rem;
+    color: #3b82f6;
+  }
+  
+  .value-card h3 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 1rem;
+  }
+  
+  .value-card p {
+    color: #666;
+    line-height: 1.6;
+  }
+  
+  /* Responsive styles */
+  @media (max-width: 992px) {
+    .about-grid,
+    .values-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .about-text {
+      order: 1;
+    }
+    
+    .about-image {
+      order: 2;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .about-header h1 {
+      font-size: 2rem;
+    }
+    
+    .about-text h2,
+    .about-values h2 {
+      font-size: 1.8rem;
+    }
+    
+    .value-card h3 {
+      font-size: 1.3rem;
+    }
+    
+    .value-card {
+      padding: 1.5rem;
+    }
+    
+    .value-icon {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 1rem;
+    }
+    
+    .value-card p {
+      font-size: 0.9rem;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .values-grid {
+      gap: 1rem;
+    }
+    
+    .value-card {
+      padding: 1rem;
+    }
+    
+    .value-icon {
+      width: 50px;
+      height: 50px;
+    }
+    
+    .value-icon i {
+      font-size: 1.2rem;
+    }
+    
+    .value-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .value-card p {
+      font-size: 0.85rem;
+      line-height: 1.4;
+    }
+  }
